@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>JJC Technologies — Portafolio de servicios 2027</title>
+<meta name="description" content="Portafolio interactivo en 3D de JJC Technologies: 8 líneas tecnológicas y 32 servicios.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="world"></canvas>
+<div id="shade"></div>
+<div id="loader"><div class="ld"><span>JJC</span><i></i></div><p>Preparando el universo JJC…</p></div>
+
+<header id="hud">
+  <div class="brand"><svg viewBox="0 0 40 40" width="26" height="26" aria-hidden="true"><path d="M20 3l14 8v18l-14 8-14-8V11z" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M20 11l7 4v10l-7 4-7-4V15z" fill="currentColor" opacity=".9"/></svg><b>JJC</b><span>Technologies</span></div>
+  <nav id="sections" aria-label="Secciones"></nav>
+  <div class="hudr"><button id="b-play" title="Recorrido automático (P)">▶</button><button id="b-notes" title="Notas (N)">N</button><button id="b-ov" title="Vista general (O)">▦</button><button id="b-fs" title="Pantalla completa (F)">⛶</button></div>
+</header>
+
+<main id="ui">
+
+<!-- 0 · PORTADA -->
+<section class="slide ui-L" data-title="Portada" data-sec="0"
+ data-notes="Apertura. Al fondo está el universo JJC: el centro es la empresa y las ocho fichas de colores son las líneas tecnológicas del portafolio. Mensaje: soluciones digitales para transformar negocios. Avanza con las flechas y la cámara viaja.">
+  <div class="panel w46 plain">
+    <div class="kicker rv">PORTAFOLIO DE SERVICIOS TECNOLÓGICOS · 2027</div>
+    <h1 class="rv" id="h1">JJC<br>Technologies</h1>
+    <p class="lead rv">Soluciones digitales para transformar negocios.</p>
+    <div class="stats rv"><div><b data-count="8">8</b><span>líneas tecnológicas</span></div><div><b data-count="32">32</b><span>servicios activos</span></div></div>
+    <div class="chips8 rv" id="chips8"></div>
+    <p class="hint rv mono">→ avanzar · ← volver · O vista general · P recorrido automático</p>
+  </div>
+</section>
+
+<!-- 1 · ENFOQUE -->
+<section class="slide ui-L" data-title="Enfoque corporativo" data-sec="1"
+ data-notes="Enfoque corporativo: ingeniería de software, inteligencia artificial y tecnologías emergentes para la transformación digital, la productividad y la evolución de los negocios. Tres valores: innovación, calidad y agilidad. Toca cada uno para resaltar su cristal.">
+  <div class="panel w46">
+    <div class="kicker rv">01 / ENFOQUE CORPORATIVO</div>
+    <h2 class="rv">Tecnología al servicio de <span class="hl">tu negocio</span></h2>
+    <p class="lead sm rv">JJC Technologies ofrece soluciones en ingeniería de software, inteligencia artificial y tecnologías emergentes, orientadas a la transformación digital, la productividad y la evolución de los negocios.</p>
+    <div class="tabs3 rv" id="enf-tabs">
+      <button data-k="1" style="--lc:#007CB8"><b>Innovación</b><span>Soluciones adaptadas a necesidades reales.</span></button>
+      <button data-k="2" style="--lc:#00877D"><b>Calidad</b><span>Pruebas, mejora continua y buenas prácticas.</span></button>
+      <button data-k="3" style="--lc:#C45417"><b>Agilidad</b><span>Entregas incrementales y colaboración.</span></button>
+    </div>
+  </div>
+</section>
+
+<!-- 2 · METODOLOGÍA -->
+<section class="slide ui-B" data-title="De la necesidad a la solución" data-sec="1"
+ data-notes="Metodología en cinco pasos: planeación, análisis y diseño, desarrollo, pruebas e implementación. Pulsa cada paso para que la esfera viaje por los portales, o usa el botón de reproducir.">
+  <div class="panel wide">
+    <div class="head rv"><div><div class="kicker">02 / METODOLOGÍA</div><h2>De la necesidad a la solución</h2></div><button class="ghost" id="met-play">▶ Recorrer los 5 pasos</button></div>
+    <ol class="steps5 rv" id="met-steps"></ol>
+  </div>
+</section>
+
+<!-- 3 · BUENAS PRÁCTICAS -->
+<section class="slide ui-R" data-title="Buenas prácticas de desarrollo" data-sec="1"
+ data-notes="Buenas prácticas: Scrum con sprints y entregas incrementales, Kanban para ver el flujo, TDD con pruebas antes del código cuando aplica, y CI/CD con pruebas y despliegues automatizados según el proyecto.">
+  <div class="panel w44">
+    <div class="kicker rv">03 / METODOLOGÍA</div>
+    <h2 class="rv">Buenas prácticas de <span class="hl">desarrollo</span></h2>
+    <div class="list4 rv" id="prac-list"></div>
+  </div>
+</section>
+
+<!-- 4 · CATÁLOGO -->
+<section class="slide ui-L" data-title="Catálogo: 8 líneas · 32 servicios" data-sec="2"
+ data-notes="Catálogo completo: ocho líneas tecnológicas y 32 servicios. Pasa el cursor sobre una tarjeta para ver su planeta iluminado en el anillo; haz clic para viajar a esa línea.">
+  <div class="panel w44">
+    <div class="kicker rv">04 / CATÁLOGO</div><h2 class="rv sm2">Ocho líneas tecnológicas · <span class="hl">32 servicios</span></h2><p class="hintr mono rv">Pasa el cursor · clic para viajar</p>
+    <div class="cat8 rv" id="cat8"></div>
+  </div>
+</section>
+
+<!-- 5–12 · LÍNEAS (se generan desde js/data.js) -->
+
+<!-- 13 · CONDICIONES -->
+<section class="slide ui-B" data-title="Condiciones comerciales" data-sec="4"
+ data-notes="Condiciones comerciales: todos los servicios del portafolio están activos; la inversión es a convenir por proyecto según alcance y complejidad; licencias, infraestructura, consumo de IA e impuestos se precisan en la cotización.">
+  <div class="panel wide">
+    <div class="kicker rv">05 / CONDICIONES COMERCIALES</div>
+    <h2 class="rv">Cada proyecto tiene una <span class="hl">propuesta a medida</span></h2>
+    <div class="cards3 rv">
+      <div class="card" style="--lc:#548500"><span class="ic">✔</span><h3>Disponibilidad</h3><p>Todos los servicios del portafolio están activos.</p></div>
+      <div class="card" style="--lc:#245AD0"><span class="ic">$</span><h3>Inversión</h3><p>Precio a convenir por proyecto, según alcance y complejidad.</p></div>
+      <div class="card" style="--lc:#C45417"><span class="ic">+</span><h3>Costos adicionales</h3><p>Licencias, infraestructura, consumo de IA e impuestos se precisan en la cotización.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 14 · ENCUENTRA TU LÍNEA -->
+<section class="slide ui-L" data-title="Encuentra tu línea" data-sec="4"
+ data-notes="Actividad con el cliente: elige qué necesita resolver y el anillo ilumina las líneas del portafolio relacionadas, con los servicios sugeridos. Es una guía orientativa; la propuesta final se define en una conversación.">
+  <div class="panel w54">
+    <div class="kicker rv">TU TURNO · GUÍA ORIENTATIVA</div>
+    <h2 class="rv sm2">¿Qué quieres <span class="hl">resolver</span>?</h2>
+    <div class="needs rv" id="needs"></div>
+    <div class="result rv" id="need-res"><p class="muted">Elige una opción y mira cómo se ilumina el anillo.</p></div>
+  </div>
+</section>
+
+<!-- 15 · CIERRE -->
+<section class="slide ui-T" data-title="Hagamos realidad tu próximo proyecto" data-sec="5"
+ data-notes="Cierre y llamado a la acción: conversemos sobre tus necesidades y definamos una propuesta tecnológica a medida. Las ocho fichas se alinean como las barras de color de la presentación original.">
+  <div class="panel w58 center plain">
+    <div class="kicker rv">JJC TECHNOLOGIES</div>
+    <h2 class="big rv">Hagamos realidad<br><span class="hl">tu próximo proyecto.</span></h2>
+    <p class="lead rv">Conversemos sobre tus necesidades y definamos una propuesta tecnológica a medida.</p>
+    <div class="cta rv" id="cta"></div>
+  </div>
+</section>
+
+</main>
+
+<div id="trname" aria-live="polite"></div>
+<div id="notes" hidden><b>Notas</b><p></p></div>
+<div id="overview" hidden></div>
+<footer id="bar"><button id="prev" aria-label="Anterior">❮</button><div id="prog"><i></i></div><span id="count" class="mono">01 / 16</span><button id="next" aria-label="Siguiente">❯</button></footer>
+
+<script src="js/three.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/world.js"></script>
+<script src="js/deck.js"></script>
+</body>
+</html>
